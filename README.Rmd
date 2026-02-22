@@ -15,7 +15,7 @@ knitr::opts_chunk$set(
 
 # iltm    
 
-iLTM: Integrated Large Tabular Model with R
+iLTM: Integrated Large Tabular Model with R. This package contains reticulate bindings for this paper, https://arxiv.org/abs/2511.15941.
 
 ## Setup 
 ```r
@@ -63,7 +63,9 @@ class_probs |> head()
 
 ### Regression
 
-iLTM provides various checkpoints with the default being `"xgbrconcat" (default): Robust preprocessing + XGBoost embeddings + concatenation`. Below showcases `"catb": CatBoost embeddings only` checkpoints. Many arguments can be passed to the iLTM python module, see (here)[https://github.com/AI-sandbox/iLTM?tab=readme-ov-file#model-checkpoints].
+iLTM provides various checkpoints with the default being `"xgbrconcat" (default): Robust preprocessing + XGBoost embeddings + concatenation`.    
+
+Below showcases `"catb": CatBoost embeddings only` checkpoints. Many arguments can be passed to the iLTM python module, see [here](https://github.com/AI-sandbox/iLTM?tab=readme-ov-file#model-checkpoints).
 
 ```{r}
 fit_reg <- iltm_fit(

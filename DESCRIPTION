@@ -1,0 +1,14 @@
+Package: iltm
+Title: reticulate interface to integrated large tabular models
+Version: 0.0.0.9000
+Authors@R: 
+    person("frank", "hull", , "frankiethull@proton.me", role = c("aut", "cre"))
+Description: "'iLTM is a foundation model for tabular data that integrates tree-derived embeddings, 
+    dimensionality-agnostic representations, 
+    a meta-trained hypernetwork, multilayer perceptron (MLP) neural networks, and retrieval. 
+    iLTM automatically handles feature scaling, categorical features, and missing values.' - github.com/AI-sandbox/iLTM"
+    iltm is a R package that allows access to the python modules via reticulate.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
